@@ -28,7 +28,7 @@ const Hero = () => {
     {
       id: 4,
       image: Hero4,
-      alt: "Lakeside retreat view 3",
+      alt: "Lakeside retreat view 4",
     },
   ];
 
@@ -43,6 +43,15 @@ const Hero = () => {
 
   const goToSlide = (index) => {
     setCurrentSlide(index);
+  };
+
+  // Smooth scroll to the Villas section
+  const handleScrollToVillas = (e) => {
+    e.preventDefault();
+    const section = document.getElementById("villas");
+    if (section) {
+      section.scrollIntoView({ behavior: "smooth" });
+    }
   };
 
   return (
@@ -79,9 +88,13 @@ const Hero = () => {
             local charm, all from the comfort of your private villa.
           </p>
 
-          <button className="bg-orange-400 hover:bg-orange-500 text-white px-8 py-3 rounded-lg text-lg font-semibold transition-colors duration-300 transform hover:scale-105">
+          <a
+            href="#villas"
+            onClick={handleScrollToVillas}
+            className="inline-block bg-orange-400 hover:bg-orange-500 text-white px-8 py-3 rounded-lg text-lg font-semibold transition-colors duration-300 transform hover:scale-105"
+          >
             Our Villas
-          </button>
+          </a>
         </div>
       </div>
 
