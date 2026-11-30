@@ -5,6 +5,20 @@ import AmenitiesSection from '../AmenitiesSection';
 import ImageGallery from '../ImageGallery';
 import Footer from '../../../components/Footer';
 
+// Import Ground Villa images as ES modules
+import img4702 from '../../../assets/villaPages/groundVillaImages/MN0_4702.webp';
+import img4719 from '../../../assets/villaPages/groundVillaImages/MN0_4719.webp';
+import img4742_2 from '../../../assets/villaPages/groundVillaImages/MN0_4742 2.webp';
+import img4772 from '../../../assets/villaPages/groundVillaImages/MN0_4772.webp';
+import img4835 from '../../../assets/villaPages/groundVillaImages/MN0_4835.webp';
+import img4838 from '../../../assets/villaPages/groundVillaImages/MN0_4838.webp';
+import img4883 from '../../../assets/villaPages/groundVillaImages/MN0_4883.webp';
+import img4985 from '../../../assets/villaPages/groundVillaImages/MN0_4985.webp';
+import img4994 from '../../../assets/villaPages/groundVillaImages/MN0_4994.webp';
+import img5040 from '../../../assets/villaPages/groundVillaImages/MN0_5040.webp';
+import img5136 from '../../../assets/villaPages/groundVillaImages/MN0_5136.webp';
+import img5403 from '../../../assets/villaPages/groundVillaImages/MN0_5403.webp';
+
 import { MessageCircle } from 'lucide-react';
 
 // Lake House Main Component
@@ -75,55 +89,55 @@ const GroundVilla = () => {
   ];
 
   const images = [
-  {
-    url: "/src/assets/villaPages/groundVillaImages/MN0_4702.webp",
-    alt: "Couple enjoying the lake house"
-  },
-  {
-    url: "/src/assets/villaPages/groundVillaImages/MN0_4719.webp",
-    alt: "Interior view of the lake house"
-  },
-  {
-    url: "/src/assets/villaPages/groundVillaImages/MN0_4742 2.webp",
-    alt: "Interior with Buddhist statue decoration"
-  },
-  {
-    url: "/src/assets/villaPages/groundVillaImages/MN0_4772.webp",
-    alt: "Lake house lobby area"
-  },
-  {
-    url: "/src/assets/villaPages/groundVillaImages/MN0_4835.webp",
-    alt: "Outdoor area of the lake house"
-  },
-  {
-    url: "/src/assets/villaPages/groundVillaImages/MN0_4838.webp",
-    alt: "Guest enjoying the outdoor space"
-  },
-  {
-    url: "/src/assets/villaPages/groundVillaImages/MN0_4883.webp",
-    alt: "Working space in outdoor area"
-  },
-  {
-    url: "/src/assets/villaPages/groundVillaImages/MN0_4985.webp",
-    alt: "Ground villa view"
-  },
-  {
-    url: "/src/assets/villaPages/groundVillaImages/MN0_4994.webp",
-    alt: "Ground villa view"
-  },
-  {
-    url: "/src/assets/villaPages/groundVillaImages/MN0_5040.webp",
-    alt: "Ground villa view"
-  },
-  {
-    url: "/src/assets/villaPages/groundVillaImages/MN0_5136.webp",
-    alt: "Ground villa view"
-  },
-  {
-    url: "/src/assets/villaPages/groundVillaImages/MN0_5403.webp",
-    alt: "Ground villa view"
-  }
-];
+    {
+      url: img4702,
+      alt: "Couple enjoying the lake house"
+    },
+    {
+      url: img4719,
+      alt: "Interior view of the lake house"
+    },
+    {
+      url: img4742_2,
+      alt: "Interior with Buddhist statue decoration"
+    },
+    {
+      url: img4772,
+      alt: "Lake house lobby area"
+    },
+    {
+      url: img4835,
+      alt: "Outdoor area of the lake house"
+    },
+    {
+      url: img4838,
+      alt: "Guest enjoying the outdoor space"
+    },
+    {
+      url: img4883,
+      alt: "Working space in outdoor area"
+    },
+    {
+      url: img4985,
+      alt: "Ground villa view"
+    },
+    {
+      url: img4994,
+      alt: "Ground villa view"
+    },
+    {
+      url: img5040,
+      alt: "Ground villa view"
+    },
+    {
+      url: img5136,
+      alt: "Ground villa view"
+    },
+    {
+      url: img5403,
+      alt: "Ground villa view"
+    }
+  ];
 
   const handleBookNow = () => {
     const message = 'Hello, I would like to book the Ground Villa.';

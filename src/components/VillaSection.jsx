@@ -3,7 +3,7 @@ import VillaCard from "./reusable/VillaCard";
 
 import LakeHouse from "../assets/villaPages/groundVillaImages/groundvillathumbnail1.webp";
 import TreeHouse from "../assets/villaPages/upperVillaImages/upper_villa_thumbnail.webp";
-import EntireVilla from "../assets/villaPages/entireVillaImages/entireVilla.webp";
+import EntireVilla from "../assets/villaPages/entireVillaImages/DJI_0023-2.webp";
 
 const VillaSection = () => {
   const navigate = useNavigate();

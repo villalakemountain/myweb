@@ -5,6 +5,20 @@ import AmenitiesSection from '../AmenitiesSection';
 import ImageGallery from '../ImageGallery';
 import Footer from '../../../components/Footer';
 
+// Import Upper Villa images as ES modules
+import img3 from '../../../assets/villaPages/upperVillaImages/Villa Lake Mountain -3.webp';
+import img72 from '../../../assets/villaPages/upperVillaImages/Villa Lake Mountain -72.webp';
+import img77 from '../../../assets/villaPages/upperVillaImages/Villa Lake Mountain -77.webp';
+import img83 from '../../../assets/villaPages/upperVillaImages/Villa Lake Mountain -83.webp';
+import img90 from '../../../assets/villaPages/upperVillaImages/Villa Lake Mountain -90.webp';
+import img95 from '../../../assets/villaPages/upperVillaImages/Villa Lake Mountain -95.webp';
+import img98 from '../../../assets/villaPages/upperVillaImages/Villa Lake Mountain -98.webp';
+import img106 from '../../../assets/villaPages/upperVillaImages/Villa Lake Mountain -106.webp';
+import img108 from '../../../assets/villaPages/upperVillaImages/Villa Lake Mountain -108.webp';
+import img114 from '../../../assets/villaPages/upperVillaImages/Villa Lake Mountain -114.webp';
+import img120 from '../../../assets/villaPages/upperVillaImages/Villa Lake Mountain -120.webp';
+import img127 from '../../../assets/villaPages/upperVillaImages/Villa Lake Mountain -127.webp';
+
 import { MessageCircle } from 'lucide-react';
 
 // Upper Villa Main Component - Mobile Responsive
@@ -82,55 +96,55 @@ const UpperVilla = () => {
   ];
 
   const images = [
-  {
-    url: "/src/assets/villaPages/upperVillaImages/Villa Lake Mountain -3.webp",
-    alt: "Villa balcony with lake view"
-  },
-  {
-    url: "/src/assets/villaPages/upperVillaImages/Villa Lake Mountain -72.webp",
-    alt: "Villa balcony with guests enjoying the view"
-  },
-  {
-    url: "/src/assets/villaPages/upperVillaImages/Villa Lake Mountain -77.webp",
-    alt: "Villa balcony relaxation area"
-  },
-  {
-    url: "/src/assets/villaPages/upperVillaImages/Villa Lake Mountain -83.webp",
-    alt: "Villa bedroom interior"
-  },
-  {
-    url: "/src/assets/villaPages/upperVillaImages/Villa Lake Mountain -90.webp",
-    alt: "Villa balcony seating area"
-  },
-  {
-    url: "/src/assets/villaPages/upperVillaImages/Villa Lake Mountain -95.webp",
-    alt: "Guest enjoying the balcony view"
-  },
-  {
-    url: "/src/assets/villaPages/upperVillaImages/Villa Lake Mountain -98.webp",
-    alt: "Guests enjoying their stay"
-  },
-  {
-    url: "/src/assets/villaPages/upperVillaImages/Villa Lake Mountain -106.webp",
-    alt: "Balcony dining area with guests"
-  },
-  {
-    url: "/src/assets/villaPages/upperVillaImages/Villa Lake Mountain -108.webp",
-    alt: "Upper villa view"
-  },
-  {
-    url: "/src/assets/villaPages/upperVillaImages/Villa Lake Mountain -114.webp",
-    alt: "Upper villa view"
-  },
-  {
-    url: "/src/assets/villaPages/upperVillaImages/Villa Lake Mountain -120.webp",
-    alt: "Upper villa view"
-  },
-  {
-    url: "/src/assets/villaPages/upperVillaImages/Villa Lake Mountain -127.webp",
-    alt: "Upper villa view"
-  }
-];
+    {
+      url: img3,
+      alt: "Villa balcony with lake view"
+    },
+    {
+      url: img72,
+      alt: "Villa balcony with guests enjoying the view"
+    },
+    {
+      url: img77,
+      alt: "Villa balcony relaxation area"
+    },
+    {
+      url: img83,
+      alt: "Villa bedroom interior"
+    },
+    {
+      url: img90,
+      alt: "Villa balcony seating area"
+    },
+    {
+      url: img95,
+      alt: "Guest enjoying the balcony view"
+    },
+    {
+      url: img98,
+      alt: "Guests enjoying their stay"
+    },
+    {
+      url: img106,
+      alt: "Balcony dining area with guests"
+    },
+    {
+      url: img108,
+      alt: "Upper villa view"
+    },
+    {
+      url: img114,
+      alt: "Upper villa view"
+    },
+    {
+      url: img120,
+      alt: "Upper villa view"
+    },
+    {
+      url: img127,
+      alt: "Upper villa view"
+    }
+  ];
 
   const handleBookNow = () => {
     const message = 'Hello, I would like to book the Upper Villa.';
