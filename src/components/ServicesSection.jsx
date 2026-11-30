@@ -2,6 +2,9 @@
 import motorcycleIcon from "../assets/serviceIcons/motorcycle.png";
 import carIcon from "../assets/serviceIcons/car.png";
 import bicycleIcon from "../assets/serviceIcons/bicycle.png";
+import cooking from "../assets/serviceIcons/cooking.png";
+import sound from "../assets/serviceIcons/sound-healing.png";
+import cinnamon from "../assets/serviceIcons/cinnamon.png";
 
 const ServicesSection = () => {
   const services = [
@@ -28,6 +31,30 @@ const ServicesSection = () => {
       description:
         "Ride, explore, and feel the heartbeat of the countryside. Guided routes through paddy fields, villages, and lakeside trails.",
       icon: bicycleIcon,
+    },
+    {
+      id: 4,
+      number: "04",
+      title: "Cooking Class",
+      description:
+        "Discover the secrets of Sri Lankan cuisine in a hands-on culinary session. Prepare authentic local dishes using fresh, aromatic spices and enjoy your homemade feast at the villa.",
+      icon: cooking,
+    },
+    {
+      id: 5,
+      number: "05",
+      title: "Sound Healing",
+      description:
+        "Melt away stress with a serene sound healing session. Immerse yourself in the gentle, restorative vibrations of singing bowls designed to calm the mind and rejuvenate the body.",
+      icon: sound,
+    },
+    {
+      id: 6,
+      number: "06",
+      title: "Art of ceylon cinnamon",
+      description:
+        "Experience the traditional Sri Lankan craft of cinnamon preparation and peeling. Enjoy an engaging, educational behind-the-scenes look at how authentic Ceylon cinnamon is harvested and made.",
+      icon: cinnamon,
     },
   ];
 
