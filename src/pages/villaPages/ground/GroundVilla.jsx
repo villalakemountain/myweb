@@ -102,7 +102,7 @@ const GroundVilla = () => {
       alt: "Interior with Buddhist statue decoration"
     },
     {
-      url: img4772,
+      url: img5403,
       alt: "Lake house lobby area"
     },
     {
@@ -134,7 +134,7 @@ const GroundVilla = () => {
       alt: "Ground villa view"
     },
     {
-      url: img5403,
+      url: img4772,
       alt: "Ground villa view"
     }
   ];

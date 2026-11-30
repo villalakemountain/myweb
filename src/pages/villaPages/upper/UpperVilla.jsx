@@ -97,7 +97,7 @@ const UpperVilla = () => {
 
   const images = [
     {
-      url: img3,
+      url: img83,
       alt: "Villa balcony with lake view"
     },
     {
@@ -109,11 +109,11 @@ const UpperVilla = () => {
       alt: "Villa balcony relaxation area"
     },
     {
-      url: img83,
+      url: img127,
       alt: "Villa bedroom interior"
     },
     {
-      url: img90,
+      url: img120,
       alt: "Villa balcony seating area"
     },
     {
@@ -137,11 +137,11 @@ const UpperVilla = () => {
       alt: "Upper villa view"
     },
     {
-      url: img120,
+      url: img3,
       alt: "Upper villa view"
     },
     {
-      url: img127,
+      url: img90,
       alt: "Upper villa view"
     }
   ];
