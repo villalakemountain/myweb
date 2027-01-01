@@ -67,6 +67,7 @@ const Hero = () => {
           >
             <img
               src={slide.image}
+              fetchPriority={index === 0 ? "high" : "low"}
               alt={slide.alt}
               className="w-full h-full object-cover"
             />

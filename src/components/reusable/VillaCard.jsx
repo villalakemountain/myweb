@@ -12,6 +12,8 @@ const VillaCard = ({
       <div className="relative h-64 overflow-hidden">
         <img 
           src={image}
+          loading="lazy"
+          decoding="async"
           alt={altText}
           className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
         />

@@ -18,6 +18,8 @@ const ImageGallery = ({ images, columns = 2 }) => {
             >
               <img 
                 src={image.url} 
+                loading="lazy"
+                decoding="async"
                 alt={image.alt}
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />

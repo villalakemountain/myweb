@@ -65,6 +65,8 @@ const IntroSection = () => {
               <div className={`aspect-[4/5] overflow-hidden ${image.className}`}>
                 <img
                   src={image.src}
+                  loading="lazy"
+                  decoding="async"
                   alt={image.alt}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
@@ -88,6 +90,8 @@ const IntroSection = () => {
                   <div className="aspect-[4/5] overflow-hidden">
                     <img
                       src={image.src}
+                      loading="lazy"
+                      decoding="async"
                       alt={image.alt}
                       className="w-full h-full object-cover"
                     />
