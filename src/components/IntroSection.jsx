@@ -1,31 +1,10 @@
 import React, { useState, useEffect } from 'react';
-// image imports
-import intro1 from "../assets/introImages/intro1.webp"
-import intro2 from "../assets/introImages/intro2.webp"
-import intro4 from "../assets/introImages/intro4.webp"
+import { home } from "../content";
+
+const { heading, text, images } = home.intro;
 
 const IntroSection = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
-  const images = [
-    {
-      id: 1,
-      src: intro4,
-      alt: "Relaxing in hammock by the lake",
-      className: ""
-    },
-    {
-      id: 2,
-      src: intro2,
-      alt: "Authentic Sri Lankan villa interior",
-      className: ""
-    },
-    {
-      id: 3,
-      src: intro1,
-      alt: "Modern comfort and local charm",
-      className: ""
-    }
-  ];
 
   // Auto slideshow for mobile
   useEffect(() => {
@@ -34,7 +13,7 @@ const IntroSection = () => {
     }, 4000); // Change slide every 4 seconds
 
     return () => clearInterval(interval);
-  }, [images.length]);
+  }, []);
 
   const goToSlide = (index) => {
     setCurrentSlide(index);
@@ -46,25 +25,28 @@ const IntroSection = () => {
         {/* Header Text */}
         <div className="text-center mb-12">
           <h2 className="text-4xl sm:text-5xl lg:text-6xl font-serif text-gray-900 mb-6">
-            Breathe. Unwind. Belong.
+            {heading}
           </h2>
           <p className="text-lg sm:text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">
-            Discover the perfect blend of authentic Sri Lankan hospitality
-            <br />
-            and modern comfort
+            {text.split("\n").map((line, index) => (
+              <React.Fragment key={index}>
+                {index > 0 && <br />}
+                {line}
+              </React.Fragment>
+            ))}
           </p>
         </div>
 
         {/* Image Grid - Desktop and Tablet */}
         <div className="hidden md:grid md:grid-cols-3 gap-6 lg:gap-8">
-          {images.map((image) => (
+          {images.map((image, index) => (
             <div
-              key={image.id}
+              key={index}
               className="group overflow-hidden bg-white shadow-lg hover:shadow-xl transition-shadow duration-300 rounded-tr-3xl rounded-bl-3xl"
             >
-              <div className={`aspect-[4/5] overflow-hidden ${image.className}`}>
+              <div className="aspect-[4/5] overflow-hidden">
                 <img
-                  src={image.src}
+                  src={image.image}
                   loading="lazy"
                   decoding="async"
                   alt={image.alt}
@@ -82,14 +64,14 @@ const IntroSection = () => {
               className="flex transition-transform duration-500 ease-in-out"
               style={{ transform: `translateX(-${currentSlide * 100}%)` }}
             >
-              {images.map((image) => (
+              {images.map((image, index) => (
                 <div
-                  key={image.id}
+                  key={index}
                   className="w-full flex-shrink-0"
                 >
                   <div className="aspect-[4/5] overflow-hidden">
                     <img
-                      src={image.src}
+                      src={image.image}
                       loading="lazy"
                       decoding="async"
                       alt={image.alt}

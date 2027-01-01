@@ -17,7 +17,7 @@ const ImageGallery = ({ images, columns = 2 }) => {
               className={`relative ${imageHeightClass} rounded-lg sm:rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300 group`}
             >
               <img 
-                src={image.url} 
+                src={image.image} 
                 loading="lazy"
                 decoding="async"
                 alt={image.alt}

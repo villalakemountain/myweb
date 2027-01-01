@@ -1,65 +1,10 @@
 import { useState, useEffect, useCallback } from "react";
 import { Star, ChevronLeft, ChevronRight, Quote } from "lucide-react";
+import { reviews as content } from "../content";
+
+const reviews = content.items;
 
 const ReviewsSection = () => {
-  const reviews = [
-    {
-      id: 1,
-      name: "Caroline Likoudis",
-      rating: 5,
-      timeAgo: "2 months ago",
-      text: "It was a lovely peaceful spot with a big yard perfect for our kids to play in, everything was good quality from the furniture to the service. We really loved the outdoor shower and the big balcony that had a table and chairs where we could sit outside and look over the lake to have our dinner. 10/10 recommend!",
-    },
-    {
-      id: 2,
-      name: "רובי אורן",
-      rating: 5,
-      timeAgo: "4 months ago",
-      text: "We were here for two weeks, it was amazing! The area is pastoral and beautiful and the villa sits right on the lake, the villa is spacious, clean and tidy and has everything you need even for a long stay, the owners are kind and dedicated and helped with any problem quickly, highly recommended! We will definitely be back again.",
-    },
-    {
-      id: 3,
-      name: "Jamie D",
-      rating: 5,
-      timeAgo: "1 year ago",
-      text: "This Villa set amongst tranquil scenery with a stunning lake view is a perfect place for any group of friends or family to recharge and spend time together. I have felt very safe and well looked after here. The owner has been very accommodating and helpful. Highly recommend.",
-    },
-    {
-      id: 4,
-      name: "Padme Office",
-      rating: 5,
-      timeAgo: "2 months ago",
-      text: "Great Villa! Great experience. Lovely owner. Highly recommended. The place is very peaceful and the view is beautiful. Perfect for a relaxing getaway.",
-    },
-    {
-      id: 5,
-      name: "Alina Mamedova",
-      rating: 5,
-      timeAgo: "1 year ago",
-      text: "Wonderful villa with a beautiful view of the lake! Very clean, modern design, everything you need for a comfortable stay. The hosts are very nice people. We really enjoyed our stay here and would love to come back!",
-    },
-    {
-      id: 6,
-      name: "Anton Kulikov",
-      rating: 5,
-      timeAgo: "1 year ago",
-      text: "The best villa in Sri Lanka!! Highly recommend! Peace and quiet, solitude with nature, a gorgeous view of the lake, and a front lawn where palm squirrels run. I arrived very late, but the owner waited for me, for which I am very grateful.",
-    },
-    {
-      id: 7,
-      name: "Laurence Camo",
-      rating: 5,
-      timeAgo: "2 years ago",
-      text: "This is a beautiful villa on the lake. It is very well maintained and has everything you need for optimal comfort. The owners are really welcoming. They invited us to eat in the downstairs part of the villa because we were staying upstairs. A great stay!",
-    },
-    {
-      id: 8,
-      name: "Janna Ivanova",
-      rating: 5,
-      timeAgo: "10 months ago",
-      text: "This stylish house is designed in a high-quality, modern, and minimalist style, which is a rare find in this area. We had struggled to find suitable accommodation before, but here we felt comfortable. We stayed on the first floor, while observing the lake from the terrace. The owner is very friendly and helpful.",
-    },
-  ];
 
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isAutoPlaying, setIsAutoPlaying] = useState(true);
@@ -80,7 +25,7 @@ const ReviewsSection = () => {
     return () => window.removeEventListener("resize", handleResize);
   }, []);
 
-  const maxIndex = reviews.length - visibleCount;
+  const maxIndex = Math.max(0, reviews.length - visibleCount);
 
   const goNext = useCallback(() => {
     setCurrentIndex((prev) => (prev >= maxIndex ? 0 : prev + 1));
@@ -124,10 +69,10 @@ const ReviewsSection = () => {
         {/* Section Header */}
         <div className="text-center mb-16">
           <p className="text-sm tracking-[0.3em] uppercase text-[#586460] mb-3 font-medium">
-            Words That Warm Our Hearts
+            {content.smallHeading}
           </p>
           <h2 className="text-4xl sm:text-5xl font-serif text-gray-900 mb-4">
-            Guest Reviews
+            {content.heading}
           </h2>
           <div className="flex items-center justify-center gap-3 mt-4">
             <span className="block w-12 h-px bg-[#586460]/30"></span>
@@ -150,9 +95,9 @@ const ReviewsSection = () => {
               ))}
             </div>
             <span className="text-2xl font-serif font-semibold text-gray-900">
-              4.8
+              {content.averageRating}
             </span>
-            <span className="text-gray-500 text-sm">from 27 reviews</span>
+            <span className="text-gray-500 text-sm">{content.reviewCount}</span>
           </div>
         </div>
 
@@ -196,7 +141,7 @@ const ReviewsSection = () => {
             >
               {reviews.map((review, index) => (
                 <div
-                  key={review.id}
+                  key={index}
                   className="flex-shrink-0 px-3"
                   style={{ width: `${100 / visibleCount}%` }}
                 >
@@ -271,7 +216,7 @@ const ReviewsSection = () => {
         {/* Google Attribution */}
         <div className="text-center mt-8">
           <a
-            href="https://www.google.com/search?q=villa+lake+mountain&ie=UTF-8#lrd=0x3ae16b5d99461a91:0x5013b5883573575c,1,,,,"
+            href={content.googleLink}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-[#586460] transition-colors"
