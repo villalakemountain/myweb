@@ -110,6 +110,8 @@ const ServicesSection = () => {
                 >
                   <img
                     src={service.icon}
+                    loading="lazy"
+                    decoding="async"
                     alt={service.title}
                     className="w-14 h-14 object-contain opacity-80 group-hover:opacity-100 transition-opacity duration-300"
                   />
