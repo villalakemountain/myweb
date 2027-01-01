@@ -1,0 +1,194 @@
+{
+  "name": "Ground Villa",
+  "tagline": "Lake View Villa in Weligama · Private Kitchen & Peaceful Stay",
+  "card": {
+    "image": "/images/ground-villa/groundvillathumbnail1.webp",
+    "alt": "Lake House with wooden deck and tropical garden",
+    "description": "Your private lakeside retreat with direct lake access, secluded garden, and intimate setting for three guests. Perfect for couples seeking tranquil mornings by the water and peaceful evenings in your own backyard sanctuary."
+  },
+  "highlights": [
+    {
+      "title": "Your Private Lakeside Retreat",
+      "items": [
+        "Ground-floor villa with a private entrance for complete privacy",
+        "Sun beds and outdoor seating overlooking the lake",
+        "Private parking on the premises"
+      ]
+    },
+    {
+      "title": "Bedrooms & Living Space",
+      "items": [
+        "2 bedrooms (1 double bed, 1 single bed) with 1 shared common bathroom",
+        "Cozy living area with a sofa, AC, ceiling fans, and hot water",
+        "Fast wifi with a dedicated desk space"
+      ]
+    },
+    {
+      "title": "Kitchen, Dining & BBQ",
+      "items": [
+        "Fully equipped private kitchen with cooking basics and refrigerator",
+        "Dedicated indoor dining area for relaxed meals",
+        "Private outdoor BBQ setup"
+      ]
+    }
+  ],
+  "aboutHeading": "About your stay",
+  "about": [
+    "Make some memories at this unique, family-friendly lakeside retreat in Weligama. Enjoy a peaceful stay at our fully furnished Lake Mountain Villa, featuring stunning lake views and a private ground-floor entrance.",
+    "Ideal for families, couples, or long stays, the villa offers complete privacy with 2 comfortable bedrooms (one double, one single), 1 shared bathroom, a cozy living area with a sofa, dining space, sun beds overlooking the water, a BBQ setup, and private parking."
+  ],
+  "notesHeading": "Housekeeping & Good to Know",
+  "notes": [
+    "Housekeeping is provided daily.",
+    "Linen and towel changes are included every two days (daily changes available upon request for an additional charge).",
+    "While there is no 24-hour caretaker on the property, our team is always available to assist you whenever required."
+  ],
+  "amenities": [
+    {
+      "name": "Air conditioning",
+      "icon": "air-conditioning"
+    },
+    {
+      "name": "Wifi",
+      "icon": "wifi"
+    },
+    {
+      "name": "Washing machine",
+      "icon": "washing-machine"
+    },
+    {
+      "name": "Refrigerator",
+      "icon": "home"
+    },
+    {
+      "name": "Sleeps three",
+      "icon": "people"
+    },
+    {
+      "name": "Lake access",
+      "icon": "view"
+    },
+    {
+      "name": "Private entrance",
+      "icon": "door"
+    },
+    {
+      "name": "Private garden",
+      "icon": "garden"
+    },
+    {
+      "name": "Mosquito net",
+      "icon": "shield"
+    },
+    {
+      "name": "Hot water",
+      "icon": "water"
+    },
+    {
+      "name": "Patio",
+      "icon": "home"
+    },
+    {
+      "name": "Desk Space",
+      "icon": "home"
+    },
+    {
+      "name": "Ceiling fan",
+      "icon": "fan"
+    },
+    {
+      "name": "Dining table",
+      "icon": "dining"
+    },
+    {
+      "name": "Essentials",
+      "icon": "home"
+    },
+    {
+      "name": "Dishes and silverware",
+      "icon": "dining"
+    },
+    {
+      "name": "Bed linens",
+      "icon": "home"
+    },
+    {
+      "name": "Private Backyard",
+      "icon": "garden"
+    },
+    {
+      "name": "Cooking basics",
+      "icon": "cup"
+    },
+    {
+      "name": "Hammock",
+      "icon": "wind"
+    },
+    {
+      "name": "Kitchen",
+      "icon": "dining"
+    },
+    {
+      "name": "BBQ grill",
+      "icon": "cup"
+    },
+    {
+      "name": "Free parking on premises",
+      "icon": "car"
+    },
+    {
+      "name": "Long term stays allowed",
+      "icon": "calendar"
+    }
+  ],
+  "gallery": [
+    {
+      "image": "/images/ground-villa/MN0_4702.webp",
+      "alt": "Couple enjoying the lake house"
+    },
+    {
+      "image": "/images/ground-villa/MN0_4719.webp",
+      "alt": "Interior view of the lake house"
+    },
+    {
+      "image": "/images/ground-villa/MN0_4742-2.webp",
+      "alt": "Interior with Buddhist statue decoration"
+    },
+    {
+      "image": "/images/ground-villa/MN0_5403.webp",
+      "alt": "Lake house lobby area"
+    },
+    {
+      "image": "/images/ground-villa/MN0_4835.webp",
+      "alt": "Outdoor area of the lake house"
+    },
+    {
+      "image": "/images/ground-villa/MN0_4838.webp",
+      "alt": "Guest enjoying the outdoor space"
+    },
+    {
+      "image": "/images/ground-villa/MN0_4883.webp",
+      "alt": "Working space in outdoor area"
+    },
+    {
+      "image": "/images/ground-villa/MN0_4985.webp",
+      "alt": "Ground villa view"
+    },
+    {
+      "image": "/images/ground-villa/MN0_4994.webp",
+      "alt": "Ground villa view"
+    },
+    {
+      "image": "/images/ground-villa/MN0_5040.webp",
+      "alt": "Ground villa view"
+    },
+    {
+      "image": "/images/ground-villa/MN0_5136.webp",
+      "alt": "Ground villa view"
+    },
+    {
+      "image": "/images/ground-villa/MN0_4772.webp",
+      "alt": "Ground villa view"
+    }
+  ]
+}

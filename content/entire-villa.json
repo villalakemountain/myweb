@@ -1,0 +1,218 @@
+{
+  "name": "Entire Villa",
+  "tagline": "Private Hilltop Retreat in Weligama · Upper & Ground Units Combined (Up to 10 Guests)",
+  "card": {
+    "image": "/images/entire-villa/DJI_0023-2.webp",
+    "alt": "Mountain villa with panoramic views",
+    "description": "Enjoy a private group getaway with a full villa booking (upper and ground units combined) for up to ten guests. You'll get total privacy, traquil nature views and a calm atmosphere away from the crowds."
+  },
+  "highlights": [
+    {
+      "title": "Upper Villa (Sleeps 7)",
+      "items": [
+        "3 air-conditioned double bedrooms (sleeps 6) & 1 non-AC single bedroom with ceiling fan",
+        "2 attached bathrooms & 1 shared common bathroom",
+        "Private balconies overlooking the lake and fully equipped kitchen"
+      ]
+    },
+    {
+      "title": "Ground Villa (Sleeps 3)",
+      "items": [
+        "1 air-conditioned double bedroom (sleeps 2) & 1 air-conditioned single bedroom (sleeps 1)",
+        "1 shared common bathroom",
+        "Second fully equipped kitchen and private ground-floor living space"
+      ]
+    },
+    {
+      "title": "Private Grounds, Lake & Forest Access",
+      "items": [
+        "Full access to the entire property, large private garden, and sit-out spaces",
+        "Direct lake access plus walking access to the natural forest area behind the garden",
+        "BBQ grill, hammock, washing machine, and free parking on premises"
+      ]
+    },
+    {
+      "title": "Experiences (On Request · Extra Cost)",
+      "items": [
+        "Private chef & lake boat experiences",
+        "Scooter rental, car rental & airport transfers",
+        "Guided cycling tours around Weligama"
+      ]
+    }
+  ],
+  "aboutHeading": "About your stay",
+  "about": [
+    "Take it easy at this unique, tranquil hilltop escape in Weligama. This peaceful lake-view villa by Artios combines both the Upper and Ground units into a single private booking for up to 10 guests—surrounded by lush coconut and cinnamon plantations.",
+    "Close enough to the beach yet secluded from the crowds, it's ideal for families, group stays, and workations—just a 5–7 minute drive to Weligama Beach (4 km to Kai Beach Club, 6 km to Secret Pearl Bar)."
+  ],
+  "notesHeading": "Guest Access & Good to Know",
+  "notes": [
+    "Full villa booking grants exclusive access to both Upper and Ground units (up to 10 guests total).",
+    "Air conditioning is available in all main bedrooms; one upper single bedroom has a ceiling fan (non-AC).",
+    "An on-site caretaker is available from morning to night to assist during your stay."
+  ],
+  "amenities": [
+    {
+      "name": "Air conditioning",
+      "icon": "air-conditioning"
+    },
+    {
+      "name": "Wi-fi",
+      "icon": "wifi"
+    },
+    {
+      "name": "Lake access",
+      "icon": "view"
+    },
+    {
+      "name": "Lake views",
+      "icon": "view"
+    },
+    {
+      "name": "Sleeps ten",
+      "icon": "wind"
+    },
+    {
+      "name": "Bed linens",
+      "icon": "home"
+    },
+    {
+      "name": "Hot water",
+      "icon": "water"
+    },
+    {
+      "name": "Ceiling fan",
+      "icon": "fan"
+    },
+    {
+      "name": "Desk Space",
+      "icon": "home"
+    },
+    {
+      "name": "BBQ grill",
+      "icon": "cup"
+    },
+    {
+      "name": "Refrigerator",
+      "icon": "home"
+    },
+    {
+      "name": "Kitchen & equipments",
+      "icon": "dining"
+    },
+    {
+      "name": "Clothing storage",
+      "icon": "home"
+    },
+    {
+      "name": "Dining table",
+      "icon": "dining"
+    },
+    {
+      "name": "Dishes and silverware",
+      "icon": "dining"
+    },
+    {
+      "name": "Free parking on premises",
+      "icon": "car"
+    },
+    {
+      "name": "Private living room",
+      "icon": "home"
+    },
+    {
+      "name": "Private entrance",
+      "icon": "door"
+    },
+    {
+      "name": "Safe provided",
+      "icon": "safe"
+    },
+    {
+      "name": "Mosquito nets",
+      "icon": "shield"
+    },
+    {
+      "name": "Private garden",
+      "icon": "garden"
+    },
+    {
+      "name": "Private Backyard",
+      "icon": "garden"
+    },
+    {
+      "name": "Patio",
+      "icon": "home"
+    },
+    {
+      "name": "Hammock",
+      "icon": "wind"
+    },
+    {
+      "name": "Cooking basics",
+      "icon": "cup"
+    },
+    {
+      "name": "Essentials",
+      "icon": "home"
+    },
+    {
+      "name": "Washing machine",
+      "icon": "washing-machine"
+    },
+    {
+      "name": "Long term stays allowed",
+      "icon": "calendar"
+    }
+  ],
+  "gallery": [
+    {
+      "image": "/images/entire-villa/MN0_5028.webp",
+      "alt": "Couple enjoying the lake house"
+    },
+    {
+      "image": "/images/entire-villa/MN0_5094.webp",
+      "alt": "Interior view of the lake house"
+    },
+    {
+      "image": "/images/ground-villa/MN0_4719.webp",
+      "alt": "Interior with Buddhist statue decoration"
+    },
+    {
+      "image": "/images/upper-villa/upper-villa-95.webp",
+      "alt": "Lake house lobby area"
+    },
+    {
+      "image": "/images/upper-villa/upper-villa-72.webp",
+      "alt": "Outdoor area of the lake house"
+    },
+    {
+      "image": "/images/ground-villa/MN0_4838.webp",
+      "alt": "Guest enjoying the outdoor space"
+    },
+    {
+      "image": "/images/ground-villa/MN0_4883.webp",
+      "alt": "Working space in outdoor area"
+    },
+    {
+      "image": "/images/ground-villa/MN0_4985.webp",
+      "alt": "Ground villa view"
+    },
+    {
+      "image": "/images/ground-villa/MN0_4994.webp",
+      "alt": "Ground villa view"
+    },
+    {
+      "image": "/images/upper-villa/upper-villa-127.webp",
+      "alt": "Ground villa view"
+    },
+    {
+      "image": "/images/ground-villa/MN0_5136.webp",
+      "alt": "Ground villa view"
+    },
+    {
+      "image": "/images/ground-villa/MN0_4772.webp",
+      "alt": "Ground villa view"
+    }
+  ]
+}

@@ -1,12 +1,13 @@
 import { Settings } from "lucide-react";
+import { contact, whatsappUrl } from "../content";
 
 function SiteUnderMaintainance() {
   const redirectToWhatsapp = () => {
-    window.open("https://wa.me/917709589459", "_blank");
+    window.open(whatsappUrl(), "_blank");
   };
 
   const redirectToTelegram = () => {
-    window.open("https://t.me/Villalakemountain", "_blank");
+    window.open(contact.links?.telegram, "_blank");
   };
 
   return (
@@ -16,7 +17,7 @@ function SiteUnderMaintainance() {
           <Settings className="animate-spin duration-1000" size={48} />
           <h1 className="text-2xl md:text-5xl font-semibold">Site Under Maintainance</h1>
           <p className="text-sm mb-2 md:text-lg">
-            The Villa Lake Mountain by Artios website is currently under maintainance. If
+            The {contact.siteName} website is currently under maintainance. If
             you need to contact us please don't hesitate to send a message.
           </p>
           <div className="flex space-x-2">

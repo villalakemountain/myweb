@@ -1,18 +1,22 @@
 import { useState } from "react";
 import { Menu, X, ChevronDown } from "lucide-react";
 import VLM_LOGO from "../assets/vlm_logo.png";
+import {
+  contact,
+  groundVilla,
+  upperVilla,
+  entireVilla,
+  whatsappUrl,
+} from "../content";
 
-const villaTypes = ["Ground Villa", "Upper Villa", "Entire Villa"];
+const villaTypes = [groundVilla.name, upperVilla.name, entireVilla.name];
 
 const BookNowDropdown = ({ align = "right", onBook }) => {
   const [isOpen, setIsOpen] = useState(false);
 
   const handleVillaBook = (villaType) => {
     const message = `Hello, I would like to book ${villaType}`;
-    window.open(
-      `https://wa.me/917709589459?text=${encodeURIComponent(message)}`,
-      "_blank",
-    );
+    window.open(whatsappUrl(message), "_blank");
     setIsOpen(false);
     if (onBook) onBook();
   };
@@ -99,7 +103,7 @@ const Navbar = () => {
               className="text-white text-2xl font-bold flex items-center space-x-2"
             >
               <img src={VLM_LOGO} alt="logo" className="h-8 w-auto" />
-              <span>Villa Lake Mountain by Artios</span>
+              <span>{contact.siteName}</span>
             </a>
           </div>
 

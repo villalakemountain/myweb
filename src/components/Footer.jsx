@@ -7,46 +7,53 @@ import {
   Home,
   Mountain,
 } from "lucide-react";
+import {
+  contact,
+  groundVilla,
+  upperVilla,
+  entireVilla,
+  whatsappUrl,
+} from "../content";
 
 const Footer = () => {
   const socialLinks = [
     {
       name: "Facebook",
       icon: Facebook,
-      url: "https://www.facebook.com/villalakemountain/",
+      url: contact.links?.facebook,
       color: "hover:text-blue-600",
     },
     {
       name: "WhatsApp",
       icon: MessageCircle,
-      url: "https://wa.me/917709589459",
+      url: whatsappUrl(),
       color: "hover:text-green-600",
     },
     {
       name: "Telegram",
       icon: Send,
-      url: "https://t.me/Villalakemountain",
+      url: contact.links?.telegram,
       color: "hover:text-blue-500",
     },
     {
       name: "Instagram",
       icon: Instagram,
-      url: "https://www.instagram.com/villalakemountain/",
+      url: contact.links?.instagram,
       color: "hover:text-pink-600",
     },
     {
       name: "Airbnb",
       icon: Home,
-      url: "https://www.airbnb.co.uk/rooms/1677953261025277903",
+      url: contact.links?.airbnb,
       color: "hover:text-red-500",
     },
     {
       name: "Booking.com",
       icon: Mountain,
-      url: "https://www.booking.com/hotel/lk/villa-lake-mountain.en-gb.html",
+      url: contact.links?.booking,
       color: "hover:text-blue-700",
     },
-  ];
+  ].filter((social) => social.url); // a link left empty in the editor is hidden
 
   return (
     <footer className="text-white" style={{ backgroundColor: "#586460" }}>
@@ -62,11 +69,11 @@ const Footer = () => {
 
               {/* </div> */}
               <span className="text-xl font-serif font-semibold">
-                Villa Lake Mountain by Artios
+                {contact.siteName}
               </span>
             </div>
             <p className="text-gray-300 text-sm">
-              Your perfect lakeside retreat in paradise
+              {contact.footerText}
             </p>
           </div>
 
@@ -84,20 +91,20 @@ const Footer = () => {
                 href="/villa/upper"
                 className="block text-gray-300 hover:text-white transition-colors text-sm"
               >
-                Upper Villa
+                {upperVilla.name}
               </a>
               <a
                 href="/villa/ground"
                 className="block text-gray-300 hover:text-white transition-colors text-sm"
               >
-                Ground Villa
+                {groundVilla.name}
               </a>
               {/* check the followng link again */}
               <a
                 href="/villa/entire" 
                 className="block text-gray-300 hover:text-white transition-colors text-sm"
               >
-                Entire Villa
+                {entireVilla.name}
               </a>
             </div>
           </div>
@@ -106,9 +113,10 @@ const Footer = () => {
           <div className="text-center md:text-right">
             <h3 className="text-lg font-semibold mb-4">Contact Us</h3>
             <div className="space-y-2 text-sm text-gray-300">
-              <p>Weligama, Southern Province</p>
-              <p>Sri Lanka</p>
-              <p>Email: villalakemountain@gmail.com</p>
+              {contact.address.map((line, index) => (
+                <p key={index}>{line}</p>
+              ))}
+              <p>Email: {contact.email}</p>
             </div>
           </div>
         </div>
@@ -146,7 +154,7 @@ const Footer = () => {
         {/* Copyright */}
         <div className="border-t border-grey-800 mt-8 pt-6 text-center">
           <p className="text-white-500 text-sm">
-            © {new Date().getFullYear()} Villa Lake Mountain by Artios. All rights
+            © {new Date().getFullYear()} {contact.siteName}. All rights
             reserved.
           </p>
         </div>

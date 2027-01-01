@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
+import { contact, groundVilla, upperVilla, entireVilla } from "../../content";
 
 const VillaNav = ({ currentPage = "villa" }) => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -30,7 +31,7 @@ const VillaNav = ({ currentPage = "villa" }) => {
           <div className="flex items-center gap-2">
             <div className="w-8 h-8 sm:w-10 sm:h-10 bg-white-900 rounded flex items-center justify-center"></div>
             <span className="text-lg sm:text-xl font-serif font-semibold text-white">
-              Villa Lake Mountain by Artios
+              {contact.siteName}
             </span>
           </div>
 
@@ -46,19 +47,19 @@ const VillaNav = ({ currentPage = "villa" }) => {
               href="/villa/ground"
               className={`${isActivePageClass("ground")} hover:text-white-900 transition-colors`}
             >
-              Ground Villa
+              {groundVilla.name}
             </a>
             <a
               href="/villa/upper"
               className={`${isActivePageClass("upper")} hover:text-white-900 transition-colors`}
             >
-              Upper Villa
+              {upperVilla.name}
             </a>
             <a
               href="/villa/entire"
               className={`${isActivePageClass("entire")} hover:text-white-900 transition-colors`}
             >
-              Entire Villa
+              {entireVilla.name}
             </a>
           </div>
 
@@ -88,19 +89,19 @@ const VillaNav = ({ currentPage = "villa" }) => {
               href="/villa/ground"
               className={`block ${isActivePageClass("ground")} hover:text-gray-900 transition-colors py-2`}
             >
-              Ground Villa
+              {groundVilla.name}
             </a>
             <a
               href="/villa/upper"
               className={`block ${isActivePageClass("upper")} hover:text-gray-900 transition-colors py-2`}
             >
-              Upper Villa
+              {upperVilla.name}
             </a>
             <a
               href="/villa/entire"
               className={`block ${isActivePageClass("entire")} hover:text-gray-900 transition-colors py-2`}
             >
-              Entire Villa
+              {entireVilla.name}
             </a>
           </div>
         )}

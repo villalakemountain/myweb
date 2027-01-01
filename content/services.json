@@ -1,0 +1,36 @@
+{
+  "smallHeading": "Explore & Experience",
+  "heading": "Our Services",
+  "items": [
+    {
+      "title": "Scooter Rental",
+      "description": "Hop on and cruise — your shortcut to discovering hidden beaches, local markets, and scenic coastal roads at your own pace.",
+      "icon": "/images/services/motorcycle.png"
+    },
+    {
+      "title": "Airport Shuttle",
+      "description": "Smooth rides to the skies, with comfort built in. We handle your pickup and drop-off so your journey starts stress-free.",
+      "icon": "/images/services/car.png"
+    },
+    {
+      "title": "Cycling Tour",
+      "description": "Ride, explore, and feel the heartbeat of the countryside. Guided routes through paddy fields, villages, and lakeside trails.",
+      "icon": "/images/services/bicycle.png"
+    },
+    {
+      "title": "Cooking Class",
+      "description": "Discover the secrets of Sri Lankan cuisine in a hands-on culinary session. Prepare authentic local dishes using fresh, aromatic spices and enjoy your homemade feast at the villa.",
+      "icon": "/images/services/cooking.png"
+    },
+    {
+      "title": "Sound Healing",
+      "description": "Melt away stress with a serene sound healing session. Immerse yourself in the gentle, restorative vibrations of singing bowls designed to calm the mind and rejuvenate the body.",
+      "icon": "/images/services/sound-healing.png"
+    },
+    {
+      "title": "Art of ceylon cinnamon",
+      "description": "Experience the traditional Sri Lankan craft of cinnamon preparation and peeling. Enjoy an engaging, educational behind-the-scenes look at how authentic Ceylon cinnamon is harvested and made.",
+      "icon": "/images/services/cinnamon.png"
+    }
+  ]
+}

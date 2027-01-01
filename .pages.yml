@@ -1,0 +1,247 @@
+# Editing screens for the website, used by Pages CMS (https://app.pagescms.org).
+# Each form below edits one file in /content. Uploaded photos go to /public/images.
+# If you rename a field here, rename it in /content and in the matching component too.
+
+media:
+  - name: images
+    label: Photos
+    input: public/images
+    output: /images
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+    maxsize: 20MB
+
+settings:
+  content:
+    merge: true
+  commit:
+    templates:
+      update: "Update {path} (website editor)"
+
+components:
+  photos:
+    type: object
+    required: true
+    list: { min: 1, collapsible: { collapsed: true, summary: "{index}. {alt}" } }
+    fields:
+      - { name: image, label: Photo, type: image, required: true }
+      - { name: alt, label: Photo description, type: string, description: Read out to blind visitors and used by Google. }
+
+content:
+  - name: home
+    label: Home page
+    type: file
+    path: content/home.json
+    operations: { create: false, delete: false }
+    fields:
+      - name: hero
+        label: Top banner
+        type: object
+        required: true
+        fields:
+          - { name: heading, label: Heading, type: string, required: true }
+          - { name: text, label: Text, type: text, required: true }
+          - { name: buttonLabel, label: Button text, type: string, required: true }
+          - { name: slides, label: Slideshow photos, component: photos, list: { min: 1, max: 8, collapsible: { collapsed: true, summary: "{index}. {alt}" } } }
+      - name: intro
+        label: Introduction
+        type: object
+        required: true
+        fields:
+          - { name: heading, label: Heading, type: string, required: true }
+          - { name: text, label: Text, type: text, required: true }
+          - { name: images, label: Photos (always 3), component: photos, list: { min: 3, max: 3, collapsible: { collapsed: true, summary: "{index}. {alt}" } } }
+      - name: villas
+        label: Villas section titles
+        type: object
+        required: true
+        description: To change the villa cards, open each villa under "Villas".
+        fields:
+          - { name: smallHeading, label: Small heading, type: string, required: true }
+          - { name: heading, label: Heading, type: string, required: true }
+
+  - name: villa-pages
+    label: Villas
+    type: group
+    items:
+      - name: ground-villa
+        label: Ground Villa
+        type: file
+        path: content/ground-villa.json
+        operations: { create: false, delete: false }
+        fields:
+          - { name: name, label: Villa name, type: string, required: true, description: Also used in the menus and the WhatsApp booking message. }
+          - { name: tagline, label: Line under the villa name, type: string, required: true }
+          - name: card
+            label: Card on the home page
+            type: object
+            required: true
+            fields:
+              - { name: image, label: Photo, type: image, required: true, options: { path: ground-villa } }
+              - { name: alt, label: Photo description, type: string, description: Read out to blind visitors and used by Google. }
+              - { name: description, label: Text, type: text, required: true }
+          - name: highlights
+            label: Key points (numbered)
+            type: object
+            required: true
+            list: { min: 1, collapsible: { collapsed: true, summary: "{index}. {title}" } }
+            fields:
+              - { name: title, label: Title, type: string, required: true }
+              - { name: items, label: Points, type: string, required: true, list: { min: 1 } }
+          - { name: aboutHeading, label: "\"About your stay\" heading", type: string, required: true }
+          - { name: about, label: "\"About your stay\" paragraphs", type: text, required: true, list: { min: 1 } }
+          - { name: notesHeading, label: "\"Good to know\" heading", type: string, required: true }
+          - { name: notes, label: "\"Good to know\" points", type: text, required: true, list: { min: 1 } }
+          - name: amenities
+            label: Amenities
+            type: object
+            required: true
+            list: { min: 1, collapsible: { collapsed: true, summary: "{name}" } }
+            fields:
+              - { name: name, label: Name, type: string, required: true }
+              - { name: icon, label: Icon, type: select, required: true, default: wind, options: { values: &amenityIcons [{ value: air-conditioning, label: Air conditioning }, { value: wifi, label: Wi-Fi }, { value: view, label: View }, { value: people, label: People }, { value: home, label: Home (general) }, { value: dining, label: Dining }, { value: cup, label: Cup / BBQ / cooking }, { value: fan, label: Fan }, { value: car, label: Car / parking }, { value: water, label: Water }, { value: door, label: Door / entrance }, { value: garden, label: Garden / trees }, { value: washing-machine, label: Washing machine }, { value: balcony, label: Balcony }, { value: calendar, label: Calendar }, { value: shield, label: Shield / mosquito net }, { value: safe, label: Safe }, { value: wind, label: Wind / other }] } }
+          - name: gallery
+            label: Photo gallery
+            component: photos
+
+      - name: upper-villa
+        label: Upper Villa
+        type: file
+        path: content/upper-villa.json
+        operations: { create: false, delete: false }
+        fields:
+          - { name: name, label: Villa name, type: string, required: true, description: Also used in the menus and the WhatsApp booking message. }
+          - { name: tagline, label: Line under the villa name, type: string, required: true }
+          - name: card
+            label: Card on the home page
+            type: object
+            required: true
+            fields:
+              - { name: image, label: Photo, type: image, required: true, options: { path: upper-villa } }
+              - { name: alt, label: Photo description, type: string, description: Read out to blind visitors and used by Google. }
+              - { name: description, label: Text, type: text, required: true }
+          - name: highlights
+            label: Key points (numbered)
+            type: object
+            required: true
+            list: { min: 1, collapsible: { collapsed: true, summary: "{index}. {title}" } }
+            fields:
+              - { name: title, label: Title, type: string, required: true }
+              - { name: items, label: Points, type: string, required: true, list: { min: 1 } }
+          - { name: aboutHeading, label: "\"About your stay\" heading", type: string, required: true }
+          - { name: about, label: "\"About your stay\" paragraphs", type: text, required: true, list: { min: 1 } }
+          - { name: notesHeading, label: "\"Good to know\" heading", type: string, required: true }
+          - { name: notes, label: "\"Good to know\" points", type: text, required: true, list: { min: 1 } }
+          - name: amenities
+            label: Amenities
+            type: object
+            required: true
+            list: { min: 1, collapsible: { collapsed: true, summary: "{name}" } }
+            fields:
+              - { name: name, label: Name, type: string, required: true }
+              - { name: icon, label: Icon, type: select, required: true, default: wind, options: { values: *amenityIcons } }
+          - name: gallery
+            label: Photo gallery
+            component: photos
+
+      - name: entire-villa
+        label: Entire Villa
+        type: file
+        path: content/entire-villa.json
+        operations: { create: false, delete: false }
+        fields:
+          - { name: name, label: Villa name, type: string, required: true, description: Also used in the menus and the WhatsApp booking message. }
+          - { name: tagline, label: Line under the villa name, type: string, required: true }
+          - name: card
+            label: Card on the home page
+            type: object
+            required: true
+            fields:
+              - { name: image, label: Photo, type: image, required: true, options: { path: entire-villa } }
+              - { name: alt, label: Photo description, type: string, description: Read out to blind visitors and used by Google. }
+              - { name: description, label: Text, type: text, required: true }
+          - name: highlights
+            label: Key points (numbered)
+            type: object
+            required: true
+            list: { min: 1, collapsible: { collapsed: true, summary: "{index}. {title}" } }
+            fields:
+              - { name: title, label: Title, type: string, required: true }
+              - { name: items, label: Points, type: string, required: true, list: { min: 1 } }
+          - { name: aboutHeading, label: "\"About your stay\" heading", type: string, required: true }
+          - { name: about, label: "\"About your stay\" paragraphs", type: text, required: true, list: { min: 1 } }
+          - { name: notesHeading, label: "\"Good to know\" heading", type: string, required: true }
+          - { name: notes, label: "\"Good to know\" points", type: text, required: true, list: { min: 1 } }
+          - name: amenities
+            label: Amenities
+            type: object
+            required: true
+            list: { min: 1, collapsible: { collapsed: true, summary: "{name}" } }
+            fields:
+              - { name: name, label: Name, type: string, required: true }
+              - { name: icon, label: Icon, type: select, required: true, default: wind, options: { values: *amenityIcons } }
+          - name: gallery
+            label: Photo gallery
+            component: photos
+
+  - name: services
+    label: Services
+    type: file
+    path: content/services.json
+    operations: { create: false, delete: false }
+    fields:
+      - { name: smallHeading, label: Small heading, type: string, required: true }
+      - { name: heading, label: Heading, type: string, required: true }
+      - name: items
+        label: Services
+        type: object
+        required: true
+        list: { min: 1, collapsible: { collapsed: true, summary: "{index}. {title}" } }
+        fields:
+          - { name: title, label: Name, type: string, required: true }
+          - { name: description, label: Description, type: text, required: true }
+          - { name: icon, label: Icon, type: image, required: true, description: A small square picture., options: { path: services } }
+
+  - name: reviews
+    label: Guest reviews
+    type: file
+    path: content/reviews.json
+    operations: { create: false, delete: false }
+    fields:
+      - { name: smallHeading, label: Small heading, type: string, required: true }
+      - { name: heading, label: Heading, type: string, required: true }
+      - { name: averageRating, label: Average rating, type: string, required: true }
+      - { name: reviewCount, label: Text beside the rating, type: string, required: true }
+      - { name: googleLink, label: Link to Google reviews, type: string, required: true }
+      - name: items
+        label: Reviews
+        type: object
+        required: true
+        list: { min: 1, collapsible: { collapsed: true, summary: "{name}" } }
+        fields:
+          - { name: name, label: Guest name, type: string, required: true }
+          - { name: rating, label: Stars (1 to 5), type: number, required: true, default: 5, options: { min: 1, max: 5 } }
+          - { name: timeAgo, label: When, type: string, required: true, description: 'For example "2 months ago". This does not update by itself.' }
+          - { name: text, label: Review, type: text, required: true }
+
+  - name: contact
+    label: Contact and links
+    type: file
+    path: content/contact.json
+    operations: { create: false, delete: false }
+    fields:
+      - { name: siteName, label: Website name, type: string, required: true }
+      - { name: footerText, label: Text under the name at the bottom, type: string, required: true }
+      - { name: whatsappNumber, label: WhatsApp number, type: string, required: true, description: "Every Book Now button uses this. Include the country code, like +94." }
+      - { name: email, label: Email, type: string, required: true }
+      - { name: address, label: Address lines, type: string, required: true, list: { min: 1 } }
+      - name: links
+        label: Links
+        type: object
+        description: Leave a link empty to hide it from the website.
+        fields:
+          - { name: facebook, label: Facebook, type: string }
+          - { name: telegram, label: Telegram, type: string }
+          - { name: instagram, label: Instagram, type: string }
+          - { name: airbnb, label: Airbnb, type: string }
+          - { name: booking, label: Booking.com, type: string }

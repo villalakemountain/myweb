@@ -1,44 +1,15 @@
 import { useNavigate } from "react-router-dom";
 import VillaCard from "./reusable/VillaCard";
+import { home, upperVilla, groundVilla, entireVilla } from "../content";
 
-import LakeHouse from "../assets/villaPages/groundVillaImages/groundvillathumbnail1.webp";
-import TreeHouse from "../assets/villaPages/upperVillaImages/upper_villa_thumbnail.webp";
-import EntireVilla from "../assets/villaPages/entireVillaImages/DJI_0023-2.webp";
+const villas = [
+  { ...upperVilla, route: "/villa/upper" },
+  { ...groundVilla, route: "/villa/ground" },
+  { ...entireVilla, route: "/villa/entire" },
+];
 
 const VillaSection = () => {
   const navigate = useNavigate();
-  const villas = [
-    {
-      id: 1,
-      image: TreeHouse,
-      villaName: "Upper Villa",
-      description: [
-        "Spacious elevated escape with breath taking lake and horizon views from three private balconies. Accommodates six guests with a dedicated living room - ideal for families and groups wanting spectacular sunsets and endless vistas.",
-      ],
-      altText: "Mountain villa with panoramic views",
-      route: "/villa/upper",
-    },
-    {
-      id: 2,
-      image: LakeHouse,
-      villaName: "Ground Villa",
-      description: [
-        "Your private lakeside retreat with direct lake access, secluded garden, and intimate setting for three guests. Perfect for couples seeking tranquil mornings by the water and peaceful evenings in your own backyard sanctuary.",
-      ],
-      altText: "Lake House with wooden deck and tropical garden",
-      route: "/villa/ground",
-    },
-    {
-      id: 3,
-      image: EntireVilla,
-      villaName: "Entire Villa",
-      description: [
-        "Enjoy a private group getaway with a full villa booking (upper and ground units combined) for up to ten guests. You'll get total privacy, traquil nature views and a calm atmosphere away from the crowds.",
-      ],
-      altText: "Mountain villa with panoramic views",
-      route: "/villa/entire",
-    },
-  ];
 
   const handleLearnMore = (route) => {
     navigate(route);
@@ -51,10 +22,10 @@ const VillaSection = () => {
           {/* Section Header */}
           <div className="text-center mb-16">
             <p className="text-sm tracking-[0.3em] uppercase text-[#586460] mb-3 font-medium">
-              Stay &amp; Discover
+              {home.villas.smallHeading}
             </p>
             <h2 className="text-4xl sm:text-5xl font-serif text-gray-900 mb-4">
-              Our Villas
+              {home.villas.heading}
             </h2>
             <div className="flex items-center justify-center gap-3 mt-4">
               <span className="block w-12 h-px bg-[#586460]/30"></span>
@@ -67,11 +38,11 @@ const VillaSection = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
             {villas.map((villa) => (
               <VillaCard
-                key={villa.id}
-                image={villa.image}
-                villaName={villa.villaName}
-                description={villa.description}
-                altText={villa.altText}
+                key={villa.route}
+                image={villa.card.image}
+                villaName={villa.name}
+                description={[villa.card.description]}
+                altText={villa.card.alt}
                 onLearnMore={() => handleLearnMore(villa.route)}
               />
             ))}

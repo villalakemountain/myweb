@@ -1,0 +1,195 @@
+{
+  "name": "Upper Villa",
+  "tagline": "Private Stay with Lake Views in Weligama · Up to 6 Guests",
+  "card": {
+    "image": "/images/upper-villa/upper_villa_thumbnail.webp",
+    "alt": "Mountain villa with panoramic views",
+    "description": "Spacious elevated escape with breath taking lake and horizon views from three private balconies. Accommodates six guests with a dedicated living room - ideal for families and groups wanting spectacular sunsets and endless vistas."
+  },
+  "highlights": [
+    {
+      "title": "Bedrooms & Bathrooms (Sleeps 6)",
+      "items": [
+        "3 air-conditioned double bedrooms (2 with attached bathrooms)",
+        "1 non-AC single bedroom with a ceiling fan",
+        "1 common bathroom shared between one double room and the single room"
+      ]
+    },
+    {
+      "title": "Private Balconies & Exclusive Access",
+      "items": [
+        "Private walkway leading to the upper villa for exclusive access",
+        "Private balconies overlooking the lake and surrounding hills",
+        "Access to the whole property with free parking on premises"
+      ]
+    },
+    {
+      "title": "Kitchen & Laundry",
+      "items": [
+        "Private kitchen fully equipped for up to 6 guests",
+        "Refrigerator, dining table, dishes, and silverware",
+        "Washing machine and hairdryer available"
+      ]
+    },
+    {
+      "title": "Nature & Island Charm",
+      "items": [
+        "Surrounded by lush greenery, fresh air, and frequent peacock sightings",
+        "Peaceful jungle setting minutes from Weligama town and beach",
+        "High-speed Wi-Fi, mosquito nets, safe, and dedicated desk space"
+      ]
+    }
+  ],
+  "aboutHeading": "About your stay",
+  "about": [
+    "Welcome to Villa Lake Mountain, a serene retreat nestled between lush tropical greenery, lake, and stunning mountain views in the heart of Weligama. Designed for privacy and comfort, our spacious Upper Villa accommodates up to 6 guests just minutes from Weligama town and the southern coast.",
+    "Ideal for families or groups seeking their own private escape, the villa features exclusive access via a private walkway, lake-facing balconies, a fully equipped kitchen for 6, and tranquil surroundings complete with frequent peacock sightings."
+  ],
+  "notesHeading": "Housekeeping & Good to Know",
+  "notes": [
+    "Fresh bedsheets and toiletries are provided (note: bedsheets are provided rather than heavy blankets).",
+    "Cleaning with fresh linen and towel changes is done every 2 days (daily service available upon request for an additional charge).",
+    "Guests have full privacy and access to the entire property.",
+    "Surrounded by nature and jungle greenery—occasional harmless insects may pass by."
+  ],
+  "amenities": [
+    {
+      "name": "Air conditioning",
+      "icon": "air-conditioning"
+    },
+    {
+      "name": "Wi-fi",
+      "icon": "wifi"
+    },
+    {
+      "name": "Lake views",
+      "icon": "view"
+    },
+    {
+      "name": "Mosquito nets",
+      "icon": "shield"
+    },
+    {
+      "name": "Sleeps six",
+      "icon": "people"
+    },
+    {
+      "name": "Bed linens",
+      "icon": "home"
+    },
+    {
+      "name": "Hot water",
+      "icon": "water"
+    },
+    {
+      "name": "Ceiling fan",
+      "icon": "fan"
+    },
+    {
+      "name": "Desk Space",
+      "icon": "home"
+    },
+    {
+      "name": "BBQ grill",
+      "icon": "cup"
+    },
+    {
+      "name": "Refrigerator",
+      "icon": "home"
+    },
+    {
+      "name": "Kitchen & equipments",
+      "icon": "dining"
+    },
+    {
+      "name": "Washing machine",
+      "icon": "washing-machine"
+    },
+    {
+      "name": "Hair dryer",
+      "icon": "wind"
+    },
+    {
+      "name": "Clothing storage",
+      "icon": "home"
+    },
+    {
+      "name": "Dining table",
+      "icon": "dining"
+    },
+    {
+      "name": "Dishes and silverware",
+      "icon": "dining"
+    },
+    {
+      "name": "Free parking on premises",
+      "icon": "car"
+    },
+    {
+      "name": "Private living room",
+      "icon": "home"
+    },
+    {
+      "name": "Private entrance",
+      "icon": "door"
+    },
+    {
+      "name": "Safe provided",
+      "icon": "safe"
+    },
+    {
+      "name": "Long term stays allowed",
+      "icon": "calendar"
+    }
+  ],
+  "gallery": [
+    {
+      "image": "/images/upper-villa/upper-villa-83.webp",
+      "alt": "Villa balcony with lake view"
+    },
+    {
+      "image": "/images/upper-villa/upper-villa-72.webp",
+      "alt": "Villa balcony with guests enjoying the view"
+    },
+    {
+      "image": "/images/upper-villa/upper-villa-77.webp",
+      "alt": "Villa balcony relaxation area"
+    },
+    {
+      "image": "/images/upper-villa/upper-villa-127.webp",
+      "alt": "Villa bedroom interior"
+    },
+    {
+      "image": "/images/upper-villa/upper-villa-120.webp",
+      "alt": "Villa balcony seating area"
+    },
+    {
+      "image": "/images/upper-villa/upper-villa-95.webp",
+      "alt": "Guest enjoying the balcony view"
+    },
+    {
+      "image": "/images/upper-villa/upper-villa-98.webp",
+      "alt": "Guests enjoying their stay"
+    },
+    {
+      "image": "/images/upper-villa/upper-villa-106.webp",
+      "alt": "Balcony dining area with guests"
+    },
+    {
+      "image": "/images/upper-villa/upper-villa-108.webp",
+      "alt": "Upper villa view"
+    },
+    {
+      "image": "/images/upper-villa/upper-villa-114.webp",
+      "alt": "Upper villa view"
+    },
+    {
+      "image": "/images/upper-villa/upper-villa-3.webp",
+      "alt": "Upper villa view"
+    },
+    {
+      "image": "/images/upper-villa/upper-villa-90.webp",
+      "alt": "Upper villa view"
+    }
+  ]
+}

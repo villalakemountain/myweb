@@ -1,0 +1,47 @@
+{
+  "hero": {
+    "heading": "Escape to Serenity, Your Private Lakeside Retreat in Weligama",
+    "text": "Your home away from home. A perfect blend of natural beauty and local charm, all from the comfort of your private villa.",
+    "buttonLabel": "Our Villas",
+    "slides": [
+      {
+        "image": "/images/home/villaLakeMountainDroneView.webp",
+        "alt": "Lakeside retreat view 1"
+      },
+      {
+        "image": "/images/home/VillaLakeMountainTouristFamily.webp",
+        "alt": "Lakeside retreat view 2"
+      },
+      {
+        "image": "/images/home/villaLakeMountainGroundGirl.webp",
+        "alt": "Lakeside retreat view 3"
+      },
+      {
+        "image": "/images/home/villaLakeMountainBedRoom.webp",
+        "alt": "Lakeside retreat view 4"
+      }
+    ]
+  },
+  "intro": {
+    "heading": "Breathe. Unwind. Belong.",
+    "text": "Discover the perfect blend of authentic Sri Lankan hospitality\nand modern comfort",
+    "images": [
+      {
+        "image": "/images/home/intro4.webp",
+        "alt": "Relaxing in hammock by the lake"
+      },
+      {
+        "image": "/images/home/intro2.webp",
+        "alt": "Authentic Sri Lankan villa interior"
+      },
+      {
+        "image": "/images/home/intro1.webp",
+        "alt": "Modern comfort and local charm"
+      }
+    ]
+  },
+  "villas": {
+    "smallHeading": "Stay & Discover",
+    "heading": "Our Villas"
+  }
+}
